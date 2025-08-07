@@ -18,16 +18,10 @@ export default function HomeScreen() {
       }
     >
       <ThemedView style={styles.titleContainer}>
-        <ThemedText type='title'>Welcome!</ThemedText>
+        <ThemedText type='title'>Updated!</ThemedText>
         <HelloWave />
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type='subtitle'>
-          Public key {process.env.EXPO_PUBLIC_API_URL}{' '}
-        </ThemedText>
-        <ThemedText type='subtitle'>
-          Secret key {process.env.SECRET_KEY}
-        </ThemedText>
         <ThemedText type='subtitle'>Step 1: Try it</ThemedText>
         <ThemedText>
           Edit{' '}
